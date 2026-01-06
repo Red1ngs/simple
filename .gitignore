@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Наші папки Tor (щоб не завантажувати сміття в репозиторій)
+proxy_system/tor_bin/
+proxy_system/tor_data/

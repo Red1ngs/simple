@@ -1,0 +1,12 @@
+[project]
+name = "manga-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "aiohttp-socks>=0.11.0",
+    "beautifulsoup4>=4.14.3",
+    "stem>=1.8.2",
+]
